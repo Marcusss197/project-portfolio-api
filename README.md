@@ -64,9 +64,3 @@ O `GET /api/projects` aceita filtro por status e por nome (parcial, ignora case)
 | POST | /api/projects/{id}/members | aloca membros |
 | DELETE | /api/projects/{id} | exclui projeto |
 | GET | /api/reports/portfolio | relatório do portfólio |
-
-## Fica pra próxima
-
-- Endpoint de membro não tem paginação nem busca, deixei simples já que é só o mock
-- O relatório carrega tudo em memória pra agregar. Resolve bem pro volume daqui, mas numa base grande valeria migrar pra query agregada direto no banco
-- Segurança é só usuário/senha fixo mesmo, sem token nem nada mais elaborado
